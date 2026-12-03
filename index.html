@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <meta name="theme-color" content="#6C3CE9" />
+  <meta name="description" content="Matematika Quest – Petualangan di Negeri Angka. Game edukasi matematika seru untuk siswa SMP kelas 7–9 bersama MIMO!" />
+  <title>Matematika Quest – Petualangan di Negeri Angka</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <link rel="apple-touch-icon" href="./icon.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="confetti-layer" class="confetti-layer" aria-hidden="true"></div>
+
+  <header class="top-hud">
+    <div class="hud-left">
+      <button id="btn-nav-home" class="brand-pill" title="Kembali ke Beranda">
+        <span class="brand-emoji">👾</span>
+        <span class="brand-text">Matematika Quest</span>
+      </button>
+    </div>
+
+    <div class="hud-center">
+      <div class="hud-stat coin-pill" title="Koin Pemain">
+        <span>🪙</span>
+        <strong id="hud-coins">0</strong>
+      </div>
+      <div class="hud-stat star-pill" title="Total Bintang">
+        <span>⭐</span>
+        <strong id="hud-stars">0</strong>
+      </div>
+    </div>
+
+    <div class="hud-right">
+      <button id="btn-toggle-sfx" class="hud-icon-btn" title="Aktif/Nonaktifkan Suara Efek">🔊 Suara</button>
+      <button id="btn-toggle-bgm" class="hud-icon-btn" title="Aktif/Nonaktifkan Musik Latar">🎵 Musik</button>
+      <button id="btn-nav-profile" class="hud-profile-btn" title="Profil & Riwayat Belajar">
+        <span>👤</span>
+        <span id="hud-player-name">Penjelajah</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="app-main" class="app-main" role="main"></main>
+
+  <footer class="app-footer">
+    <p>Matematika Quest – Petualangan di Negeri Angka • Belajar Matematika SMP Jadi Seru Bersama MIMO!</p>
+  </footer>
+
+  <script src="./js/audio.js"></script>
+  <script src="./js/mimo.js"></script>
+  <script src="./js/storage.js"></script>
+  <script src="./js/data-worlds.js"></script>
+  <script src="./js/games.js"></script>
+  <script src="./js/app.js"></script>
+</body>
+</html>

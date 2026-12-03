@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6C3CE9"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#A855F7"/>
+      <stop offset="100%" stop-color="#6D28D9"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="110" cy="110" r="24" fill="#FACC15" opacity="0.85"/>
+  <circle cx="410" cy="130" r="16" fill="#FFFFFF" opacity="0.7"/>
+  <circle cx="400" cy="390" r="20" fill="#FACC15" opacity="0.8"/>
+  <!-- MIMO body -->
+  <ellipse cx="256" cy="295" rx="135" ry="125" fill="url(#body)"/>
+  <!-- Horns -->
+  <path d="M165 195 Q140 130 185 155 Z" fill="#FACC15"/>
+  <path d="M347 195 Q372 130 327 155 Z" fill="#FACC15"/>
+  <!-- Belly -->
+  <ellipse cx="256" cy="335" rx="82" ry="68" fill="#EDE9FE"/>
+  <!-- Eyes -->
+  <circle cx="205" cy="245" r="32" fill="#FFFFFF"/>
+  <circle cx="307" cy="245" r="32" fill="#FFFFFF"/>
+  <circle cx="212" cy="245" r="16" fill="#1E1B4B"/>
+  <circle cx="314" cy="245" r="16" fill="#1E1B4B"/>
+  <circle cx="218" cy="238" r="6" fill="#FFFFFF"/>
+  <circle cx="320" cy="238" r="6" fill="#FFFFFF"/>
+  <!-- Smile -->
+  <path d="M210 300 Q256 340 302 300" stroke="#1E1B4B" stroke-width="12" stroke-linecap="round" fill="none"/>
+  <!-- Cheeks -->
+  <ellipse cx="165" cy="285" rx="18" ry="10" fill="#F472B6" opacity="0.7"/>
+  <ellipse cx="347" cy="285" rx="18" ry="10" fill="#F472B6" opacity="0.7"/>
+  <!-- Math badge -->
+  <text x="256" y="362" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="44" fill="#6D28D9">+ × =</text>
+</svg>
